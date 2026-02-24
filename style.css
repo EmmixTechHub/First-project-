@@ -1,0 +1,253 @@
+ *,
+ *::before,
+ *::after {
+  box-sizing: border-box;
+}
+  body{
+    margin: 0px;
+    font-family: EB Garamond;
+    background-color:RGB(234, 221, 202) ;
+  }
+    .topbar{
+      background-color: white;
+      display: flex;
+      font-size:clamp(12px, 1.2vw, 1.5rem);
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding:10px;
+    }
+    .hamburger{
+      display: none;
+      font-size: 20px;
+    }
+    @media (max-width: 600px){
+
+  /* show hamburger on phone */
+  .hamburger{
+    display:block;
+  }
+
+  /* hide navbar links on phone */
+  .navbar{
+    display:none;
+  }
+
+}
+    .navbar ul{
+      display:flex;
+      list-style: none;
+      gap: 8px;
+      font-weight: b;
+      color: brown;
+    }
+    .name {
+      font-size: 1rem;
+    }
+    .pic{
+      width: 30vw;
+      height: 17vh;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .img {
+      width: 30vw;
+      height: 17vh;
+      padding: 6px;
+      border-radius: 50%;
+      border: solid brown 4px;
+      margin-left: 10px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 13px;
+      padding-block: 20px;
+    }
+    .submit {
+      width:45%;
+      height: 100%;
+      padding: 9px 8px;
+      border-radius: 15px;
+      border: none;
+      background-color: green;
+      color: white;
+      font-weight: bold;
+    }
+    .Contact {
+      width: 45%;
+      height: 100%;
+      padding: 9px 8px;
+      border-radius: 19px;
+      border: solid green 2px;
+      background-color: #EADDCA;
+      color: green;
+      font-weight: bold;
+    }
+    .about{
+      background-color: white;
+      width:100%;
+      padding: 16px 13px;
+      display: flex;
+      gap: 18px;
+    }
+    .about-write{
+      font-size: clamp(1rem, 2vw, 3rem);
+      word-spacing: 1px;
+      letter-spacing: 0.5px;
+      width: 100%;
+      max-width: 600px);
+    }
+    .hero-text{
+      font-size: 1.5rem;
+      font-weight: bold;
+      
+    }
+    .hero-text2{
+      font-size: 1rem;
+      font-weight: 500;
+      word-spacing: 2px;
+      
+    }
+    .About h3{
+      margin-top: 10px;
+      margin-bottom: 8px;
+      margin-left:9px;
+    }
+    .about-icon {
+      width: 100px;
+      height: 80px;
+      color:blue;
+    }
+    .skills{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+    }
+    .skills-box{
+      gap: 6px;
+      margin-right:10px;
+      font-size: clamp(0.8rem, 2vw, 2rem);
+    }
+    .create{
+      
+      background-color: white;
+      padding:8px 10px;
+      margin: 1px;
+      border-radius: 20px;
+      font-weight: bold;
+      text-align: center;
+      word-spacing: 7px;
+    }
+    span{
+      font-size: 16px;
+      font-weight:bold;
+    }
+    .design{
+      font-size: clamp(1rem, 2vw, 2rem);
+      background-color: white;
+      padding: 2px 9px;
+      border-radius: 17px;
+    }
+    .design h5{
+      font-size: clamp(0.8rem, 2vw, 2rem);
+      margin: 0 0 0px 0;
+    }
+    .design p{
+      font-size: clamp(0.6rem, 2vw, 2rem);
+      margin: 0px;
+    }
+    .skills-box{
+      display: flex;
+    }
+    .h5{
+      margin-left:15px ;
+      font: 10px;
+    }
+    .grid{
+    display: grid;
+     grid-template-columns: repeat(3,1fr);
+     gap: 10px;
+     margin-right: 10px;
+     margin-left: 10px;
+    }
+    @media (max-width: 600px){
+      .grid{
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+    .card{
+      background-color: white;
+      color: brown;
+      padding: 5px;
+      font-size: clamp(1rem, 2vw, 3rem);
+      border-radius: 10px;
+      max-width: 600px;
+      
+    }
+    .p {
+      margin:0px 15px;
+      font-size:1.1rem;
+      color: brown;
+      
+    }
+    .h {
+      margin: 0px 15px;
+      color: brown;
+    }!important
+    .face {
+      color: green;
+      font-size: 40px;
+    }
+    .brand h3{
+      margin-bottom: 3px;
+      color: brown;
+      background-color: white;
+    }
+    .bran{
+      display: block;
+      font-size: 0.8rem;
+      line-height: 2rem;
+      word-spacing: 5px;
+      color: green;
+      width: 20%;
+    }
+    label{
+      display: block;
+      font-weight: 500;
+    }
+    .form{
+      background-color:#ffff ;
+      padding: 1rem;
+      width: 60%;
+      border-radius: 10px;
+      margin-top: 5px;
+      color: brown;
+    }
+    .reach{
+     display: flex;
+     padding: 0px 15px;
+     gap: 20px;
+     width:100%;
+     flex-wrap: wrap;
+    }
+    input{
+      border: none;
+      border-bottom: 1px solid black;
+      width: 100%;
+    }
+    .submit2 {
+      padding: 5px 30%;
+      margin: 9px auto 0px auto;
+      border: none;
+      background-color: brown;
+      color: white;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+    }
+    textarea{
+      width: 100%;
+    }
