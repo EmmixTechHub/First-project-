@@ -129,30 +129,28 @@
     .skills-box{
       gap: 6px;
       margin-right:10px;
-      font-size: clamp(0.8rem, 2vw, 2rem);
     }
     .create{
       
       background-color: white;
       padding:8px 10px;
-      margin: 1px;
       border-radius: 20px;
-      font-weight: bold;
-      text-align: center;
+      font-weight: 600;
       word-spacing: 7px;
+      font-size: clamp(0.7rem, 2vw, 2rem);
     }
     span{
       font-size: 16px;
       font-weight:bold;
     }
     .design{
-      font-size: clamp(1rem, 2vw, 2rem);
+      font-size: clamp(0.7rem, 2vw, 2rem);
       background-color: white;
       padding: 2px 9px;
       border-radius: 17px;
     }
     .design h5{
-      font-size: clamp(0.8rem, 2vw, 2rem);
+      font-size: clamp(0.7rem, 2vw, 2rem);
       margin: 0 0 0px 0;
     }
     .design p{
@@ -186,6 +184,9 @@
       border-radius: 10px;
       max-width: 600px;
       
+    }
+    .card p{
+      font-size: clamp(0.8rem, 2vw, 2rem);
     }
     .p {
       margin:0px 15px;
